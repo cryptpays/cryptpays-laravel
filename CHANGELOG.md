@@ -2,7 +2,7 @@
 
 All notable changes to this package will be documented in this file.
 
-## 0.1.0 - Unreleased
+## 0.1.0 - 2026-12-01
 
 - Add Laravel 12 and 13 service-provider compatibility with advisory blocking enabled.
 - Bind the official PHP SDK client with configurable PSR-18 transport and timeouts.
