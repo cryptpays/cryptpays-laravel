@@ -1,6 +1,6 @@
 # Laravel quick start
 
-These installation commands apply after the owner-approved Packagist release of this Laravel package. Its core `cryptpays/sdk-php:^0.1.0` dependency is already available through Packagist.
+Install the released Laravel package and its `cryptpays/sdk-php:^0.1.0` dependency from Packagist. The maintained public guide is available in the [official Laravel SDK documentation](https://docs.cryptpays.com/sdk-laravel.html).
 
 ## 1. Install and publish configuration
 

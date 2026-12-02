@@ -2,6 +2,10 @@
 
 All notable changes to this package will be documented in this file.
 
+## Unreleased
+
+- Replace pre-publication installation wording with the released Packagist command and links to the official SDK guide, integrations directory, and public changelog.
+
 ## 0.1.0 - 2026-12-01
 
 - Add Laravel 12 and 13 service-provider compatibility with advisory blocking enabled.

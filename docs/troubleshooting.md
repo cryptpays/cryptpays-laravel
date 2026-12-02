@@ -56,6 +56,6 @@ Do not call `env()` from application code. Access published settings through `co
 
 The remote outcome may be uncertain. Payment creation is never automatically retried. Reconcile deliberately using the same exact ticker, callback URL, payout address, transport, pending flag, confirmations, priority, and conversion setting; do not change identity to force another address.
 
-## Package installation before the Laravel release
+## Package installation
 
-The core `cryptpays/sdk-php:^0.1.0` dependency is published through Packagist. This Laravel package must not be advertised as installable from Packagist until its owner-approved release is registered. Its distributable metadata contains no absolute path or private repository reference.
+Both `cryptpays/laravel:^0.1` and its `cryptpays/sdk-php:^0.1.0` dependency are published through Packagist. Install them through the standard Composer command from the README. The distributable metadata contains no absolute path or private repository reference.

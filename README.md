@@ -6,6 +6,12 @@ This package adds framework-native dependency injection, configuration, an optio
 
 Start with the [secure Laravel quick start](docs/quick-start.md). Complete DI, facade, callback, QR, pricing, log, and exception examples are in [Merchant integration examples](docs/merchant-examples.md); operational failures are covered by [Troubleshooting](docs/troubleshooting.md).
 
+- Official guide: [Laravel SDK documentation](https://docs.cryptpays.com/sdk-laravel.html)
+- Package: [cryptpays/laravel on Packagist](https://packagist.org/packages/cryptpays/laravel)
+- Source and issues: [github.com/cryptpays/cryptpays-laravel](https://github.com/cryptpays/cryptpays-laravel)
+- SDK directory: [CryptPays integrations](https://cryptpays.com/integrations)
+- Release history: [CryptPays changelog](https://cryptpays.com/changelog)
+
 ## Requirements
 
 | Laravel | Package PHP requirement | Framework PHP requirement |
@@ -19,7 +25,7 @@ The initial release matrix is Laravel 12 and 13. Laravel 10 and 11 are not relea
 
 ## Installation
 
-The core PHP SDK is published as `cryptpays/sdk-php`. After this Laravel package is published:
+Install the released package from Packagist, then publish its configuration if customization is required:
 
 ```bash
 composer require cryptpays/laravel:^0.1

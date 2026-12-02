@@ -1,6 +1,6 @@
 # Laravel installation and configuration
 
-## Installation after release
+## Installation
 
 ```bash
 composer require cryptpays/laravel:^0.1
